@@ -2,6 +2,15 @@
 
 **不盯屏，也能看清驿站每一天。** 面向驿站管理员的 AI 事件溯源助手。
 
+<div align="center">
+
+[![Anker 首届黑客松 智能安防赛道冠军](https://img.shields.io/badge/%F0%9F%8F%86_ANKER_%E9%A6%96%E5%B1%8A%E9%BB%91%E5%AE%A2%E6%9D%BE-%E6%99%BA%E8%83%BD%E5%AE%89%E9%98%B2%E8%B5%9B%E9%81%93%E5%86%A0%E5%86%9B-d4a017?style=for-the-badge&labelColor=1a1a1a)](https://github.com/TraceVisionLab/partrace-vision)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
+**Anker 首届黑客松挑战赛 · 智能安防赛道冠军**
+
+</div>
+
 **首版存储采用 PostgreSQL + pgvector，业务数据与事件向量同库分表。** 图片和视频保存在文件或对象存储中。
 
 **主端采用 Android：Kotlin + Compose，复用官方 KMP/Compose 示例。** 官方 App SDK 提供事件查询、缩略图、回放、下载及设备控制，适合首轮取证与核查；Web 桌面查阅放到后续。
@@ -142,4 +151,25 @@ Android 保留用户设计的首页、AI、我的三入口 Compose 界面、独�
 
 报警尚未接入；AI 追溯已连接现有 Agent API，实现录像／区域、计划确认、运行停止与恢复、结果引用和服务端历史界面，采用轮询，未订阅 SSE。真实模型计划与失败状态已在模拟录像上回读，成功分析与真实事件引用仍待验收，见 [Android Agent 验证](openspec/changes/d07-android-agent/verification.md)及 [Android 说明](android/README.md#agent-api-接入)。本地静音不修改摄像头报警；站点选择仅为界面分组，不对应 SDK 房屋或设备过滤。构建、UI、设备服务与实际摄像头操作分别记录，模拟器连接真实设备不替代 Android 真机检查，也不代表 D06 全部能力或 D10 业务闭环验收。
 
-官方材料限定本次参赛使用，仓库设为私有，来源与使用范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+官方材料限定本次参赛使用，来源与使用范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+## 许可证
+
+本项目团队原创代码以 **GNU General Public License v3.0** 发布，全文见 [LICENSE](LICENSE)。
+
+```text
+ParTrace Vision · 驿站追迹
+Copyright (C) 2026 ParTrace Vision contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+```
+
+第三方组件及 Anker / eufy 官方示例代码不适用本许可证，保留各自的授权与使用范围，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)；分发时请同时遵守它们的条款。
